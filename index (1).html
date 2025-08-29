@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Book Study (Prescribed Novel) — Exam Prep</title>
+  <style>
+    :root {
+      --bg: #ffffff;
+      --ink: #111827;     /* zinc-900 */
+      --muted: #374151;   /* grey-700 */
+      --accent: #4338ca;  /* indigo-700 */
+      --card: #f8fafc;    /* slate-50 */
+      --line: #e5e7eb;    /* grey-200 */
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif;
+      color: var(--ink); background: linear-gradient(#f8fafc, #fff);
+    }
+    .wrap { max-width: 920px; margin: 0 auto; padding: 32px 16px 64px; }
+    h1 { margin: 0 0 6px; font-size: clamp(24px, 3vw, 34px); line-height: 1.15; }
+    .banner { color: var(--muted); font-weight: 600; }
+    .lead { margin-top: 12px; color: var(--muted); }
+    .controls { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 24px; }
+    button, .btn {
+      border: 1px solid var(--line); background: #fff; color: var(--ink); padding: 8px 12px; border-radius: 12px;
+      font-weight: 600; cursor: pointer;
+    }
+    button.primary { background: var(--accent); color: #fff; border-color: var(--accent); }
+    .grid { display: grid; grid-template-columns: 1fr; gap: 12px; }
+    @media (min-width: 760px) { .grid { grid-template-columns: 1fr 1fr; } }
+    details {
+      background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 6px 10px;
+    }
+    summary {
+      list-style: none; cursor: pointer; padding: 12px; border-radius: 12px; outline: none; font-weight: 700;
+      display: flex; align-items: center; gap: 10px;
+    }
+    summary::-webkit-details-marker { display: none; }
+    .chev { margin-left: auto; transition: transform .2s ease; }
+    details[open] .chev { transform: rotate(90deg); }
+    .content { padding: 0 12px 12px 12px; color: var(--muted); }
+    ul { margin: 10px 0 0 18px; }
+    li { margin: 6px 0; }
+    footer {
+      margin-top: 18px; padding: 14px; border: 1px solid #c7d2fe; background: #eef2ff; border-radius: 14px; color: #1f2937;
+    }
+    .small { font-size: 14px; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <h1>Book Study (Prescribed Novel) — Exam Prep</h1>
+      <div class="banner">Critical reading, clear thinking, confident exam prep</div>
+      <p class="lead">A book study is <em>more than “I read the chapters.”</em> Come ready to think, link to lecture notes, and talk.</p>
+      <div class="controls">
+        <button class="primary" id="openAll">Expand all</button>
+        <button id="closeAll">Collapse all</button>
+        <a class="btn" href="#ground-rule">Jump to ground rule</a>
+      </div>
+    </header>
+
+    <section class="grid" aria-label="Sections">
+      <details id="why">
+        <summary>
+          <span>Why this helps for exams</span>
+          <span class="chev">▶</span>
+        </summary>
+        <div class="content">
+          <ul>
+            <li>Understand the novel beyond plot</li>
+            <li>Practise linking lecture ideas to the text</li>
+            <li>Build confidence in clear, critical responses</li>
+          </ul>
+        </div>
+      </details>
+
+      <details id="will">
+        <summary>
+          <span>What we will do</span>
+          <span class="chev">▶</span>
+        </summary>
+        <div class="content">
+          <ul>
+            <li>Discuss main ideas/themes</li>
+            <li>Consider characters’ choices and development</li>
+            <li>Notice language/technique (narrator, imagery, tone, structure)</li>
+            <li>Connect points to lecture/study-guide ideas</li>
+            <li>Invite questions about parts you found tricky</li>
+          </ul>
+        </div>
+      </details>
+
+      <details id="wont">
+        <summary>
+          <span>What we won’t do</span>
+          <span class="chev">▶</span>
+        </summary>
+        <div class="content">
+          <ul>
+            <li>Retell the plot scene by scene</li>
+            <li>Read in the session to catch up</li>
+            <li>Give spoilers beyond the assigned chapters</li>
+          </ul>
+        </div>
+      </details>
+
+      <details id="before">
+        <summary>
+          <span>Before the session (≈10 minutes)</span>
+          <span class="chev">▶</span>
+        </summary>
+        <div class="content">
+          <ul>
+            <li>Read the set chapters (non-negotiable)</li>
+            <li>Skim lecture notes/study guide; note 1–2 ideas you noticed in the reading</li>
+            <li>Mark one part you found interesting, confusing, or powerful</li>
+            <li>Note anything you struggled to understand—be ready to ask about it</li>
+          </ul>
+        </div>
+      </details>
+
+      <details id="havent">
+        <summary>
+          <span>If you haven’t read</span>
+          <span class="chev">▶</span>
+        </summary>
+        <div class="content">
+          <ul>
+            <li>You can’t join in properly—no plot catch-ups</li>
+            <li>You’ll miss a chance to test ideas for the exam</li>
+            <li>You may feel lost when others link to the text</li>
+          </ul>
+        </div>
+      </details>
+
+      <details id="ready">
+        <summary>
+          <span>Have ready (online)</span>
+          <span class="chev">▶</span>
+        </summary>
+        <div class="content">
+          <ul>
+            <li>The novel (print or e-book)</li>
+            <li>Lecture notes/study guide</li>
+            <li>Brief notes on tricky parts you want clarified</li>
+          </ul>
+        </div>
+      </details>
+    </section>
+
+    <footer id="ground-rule">
+      <p class="small"><strong>Ground rule:</strong> We study the book, not just the story. Keep contributions brief and focused on ideas.</p>
+    </footer>
+  </main>
+
+  <script>
+    const openAllBtn = document.getElementById('openAll');
+    const closeAllBtn = document.getElementById('closeAll');
+    const panels = Array.from(document.querySelectorAll('details'));
+    openAllBtn.addEventListener('click', () => panels.forEach(d => d.open = true));
+    closeAllBtn.addEventListener('click', () => panels.forEach(d => d.open = false));
+  </script>
+</body>
+</html>
